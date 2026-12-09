@@ -1,6 +1,6 @@
 {
-  "name": "dima-lurie",
-  "description": "Claude Code plugins published by dima-lurie. Each plugin lives in a repo of its own; this one only lists them.",
+  "name": "workbench",
+  "description": "dima-lurie's Claude Code plugins. Each lives in a repo of its own; this one only lists them.",
   "owner": {
     "name": "dima-lurie"
   },
@@ -17,7 +17,7 @@
     },
     {
       "name": "caliper",
-      "description": "A repo's own tooling for working with an AI agent: every change from an issue to a reviewed PR, a GitHub Project as the board, Conventional Commits, releases and a Python gate.",
+      "description": "A repo's own tooling for working with an AI agent: every change from an issue to a reviewed PR, a GitHub Project as the board, Conventional Commits, releases and a Python gate, run the same way locally and in CI.",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/dima-lurie/caliper.git",
