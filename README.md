@@ -1,11 +1,11 @@
-# toolbox
+# workbench
 
 **dima-lurie's Claude Code plugins, in one marketplace.**
 
 <div align="center">
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dima-lurie/toolbox/badge)](https://scorecard.dev/viewer/?uri=github.com/dima-lurie/toolbox) ![macOS](https://img.shields.io/badge/macOS-supported-success?logo=apple) ![Linux](https://img.shields.io/badge/Linux-supported-success?logo=linux)<br>
-[![License](https://img.shields.io/github/license/dima-lurie/toolbox)](LICENSE) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/dimalurie)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dima-lurie/workbench/badge)](https://scorecard.dev/viewer/?uri=github.com/dima-lurie/workbench) ![macOS](https://img.shields.io/badge/macOS-supported-success?logo=apple) ![Linux](https://img.shields.io/badge/Linux-supported-success?logo=linux)<br>
+[![License](https://img.shields.io/github/license/dima-lurie/workbench)](LICENSE) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/dimalurie)
 
 </div>
 
@@ -21,9 +21,9 @@ A [Claude Code](https://code.claude.com/docs/en/overview) plugin marketplace. It
 In Claude Code:
 
 ```
-/plugin marketplace add dima-lurie/toolbox
-/plugin install blueprint@toolbox
-/plugin install caliper@toolbox
+/plugin marketplace add dima-lurie/workbench
+/plugin install blueprint@workbench
+/plugin install caliper@workbench
 ```
 
 Both need [uv](https://docs.astral.sh/uv/), on macOS or Linux; Windows is not supported. Each plugin's README says what it does and how to start with it.
