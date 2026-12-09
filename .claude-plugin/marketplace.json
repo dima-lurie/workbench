@@ -1,0 +1,29 @@
+{
+  "name": "dima-lurie",
+  "description": "Claude Code plugins published by dima-lurie. Each plugin lives in a repo of its own; this one only lists them.",
+  "owner": {
+    "name": "dima-lurie"
+  },
+  "plugins": [
+    {
+      "name": "blueprint",
+      "description": "A unified design-record system: design, build, implement and sync, with one record for what a system should do and why.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/dima-lurie/blueprint.git",
+        "path": "plugin",
+        "ref": "release"
+      }
+    },
+    {
+      "name": "caliper",
+      "description": "A repo's own tooling for working with an AI agent: every change from an issue to a reviewed PR, a GitHub Project as the board, Conventional Commits, releases and a Python gate.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/dima-lurie/caliper.git",
+        "path": "plugin",
+        "ref": "release"
+      }
+    }
+  ]
+}
