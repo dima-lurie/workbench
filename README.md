@@ -28,6 +28,12 @@ In Claude Code:
 
 Both need [uv](https://docs.astral.sh/uv/), on macOS or Linux; Windows is not supported. Each plugin's README says what it does and how to start with it.
 
+## Start a project with both
+
+1. Install both plugins, as above.
+2. Set up the repo for caliper: write `.caliper.toml` and run `caliper repo setup`, as [caliper's README](https://github.com/dima-lurie/caliper#start-a-repo) says. The repo then works through issues, a board, reviewed PRs and releases.
+3. Keep the design in Blueprint's records, through the `blueprint` command, as [Blueprint's README](https://github.com/dima-lurie/blueprint#readme) says.
+
 ## Contributing
 
 This repo only lists the plugins, so it takes no issues. Report a problem or propose something in the plugin's own repo, through its Proposal or Bug report form; see [CONTRIBUTING.md](CONTRIBUTING.md). Report a vulnerability privately, as [SECURITY.md](SECURITY.md) says.
