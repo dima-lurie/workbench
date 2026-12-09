@@ -1,6 +1,6 @@
 {
-  "name": "dima-lurie",
-  "description": "Claude Code plugins published by dima-lurie. Each plugin lives in a repo of its own; this one only lists them.",
+  "name": "toolbox",
+  "description": "dima-lurie's Claude Code plugins. Each lives in a repo of its own; this one only lists them.",
   "owner": {
     "name": "dima-lurie"
   },
