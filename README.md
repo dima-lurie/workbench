@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.svg" alt="workbench: a workbench drawn as a blueprint, with a caliper and two squares on it" width="280"></p>
+
 # workbench
 
 **Two Claude Code plugins for building with an AI agent: one runs the work, one keeps the design.**
