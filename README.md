@@ -2,7 +2,7 @@
 
 # workbench
 
-**Two Claude Code plugins for building with an AI agent: one runs the work, one keeps the design.**
+**A workbench for AI coding agents: tooling that makes them ship like an engineer.**
 
 <div align="center">
 
