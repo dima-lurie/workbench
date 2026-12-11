@@ -1,6 +1,6 @@
 # workbench
 
-**dima-lurie's Claude Code plugins, in one marketplace.**
+**Two Claude Code plugins for building with an AI agent: one runs the work, one keeps the design.**
 
 <div align="center">
 
@@ -9,34 +9,55 @@
 
 </div>
 
-A [Claude Code](https://code.claude.com/docs/en/overview) plugin marketplace. It only lists the plugins: each lives in a repo of its own, with its code, issues and releases, and is installed from that repo's `release` branch.
+## Try it
 
-| Plugin | What it is | Repo |
-|---|---|---|
-| `blueprint` | A design-record system: what a system should do, and why, kept next to the code | [dima-lurie/blueprint](https://github.com/dima-lurie/blueprint) |
-| `caliper` | A repo's own tooling for working with an AI agent: issues, a board, commits, releases and a Python gate | [dima-lurie/caliper](https://github.com/dima-lurie/caliper) |
+1. **Add the marketplace.** Paste into [Claude Code](https://code.claude.com/docs/en/overview):
 
-## Install
+   ```
+   /plugin marketplace add dima-lurie/workbench
+   ```
 
-In Claude Code:
+2. **Install the plugins.** One, or both:
 
-```
-/plugin marketplace add dima-lurie/workbench
-/plugin install blueprint@workbench
-/plugin install caliper@workbench
-```
+   ```
+   /plugin install caliper@workbench
+   /plugin install blueprint@workbench
+   ```
 
-Both need [uv](https://docs.astral.sh/uv/), on macOS or Linux; Windows is not supported. Each plugin's README says what it does and how to start with it.
+3. **Set up your repo.** Open it in Claude Code and run:
 
-## Start a project with both
+   ```
+   /caliper:init
+   /blueprint:init
+   ```
 
-1. Install both plugins, as above.
-2. Set up the repo for caliper: write `.caliper.toml` and run `caliper repo setup`, as [caliper's README](https://github.com/dima-lurie/caliper#start-a-repo) says. The repo then works through issues, a board, reviewed PRs and releases.
-3. Keep the design in Blueprint's records, through the `blueprint` command, as [Blueprint's README](https://github.com/dima-lurie/blueprint#readme) says.
+   Each walks you through its steps, one at a time.
 
-## Contributing
+You now have:
 
-This repo only lists the plugins, so it takes no issues. Report a problem or propose something in the plugin's own repo, through its Proposal or Bug report form; see [CONTRIBUTING.md](CONTRIBUTING.md). Report a vulnerability privately, as [SECURITY.md](SECURITY.md) says.
+- **With caliper:** a board, issue forms, git hooks, CI checks, a protected `main` and a release workflow. Your agent works issue by issue, through reviewed PRs.
+- **With Blueprint:** a tree of design records in `blueprint/`. Each decision, with its why, sits next to the code. *(Work in progress: the record commands work, the lifecycle skills do not exist yet.)*
+
+Needs macOS or Linux, and [uv](https://docs.astral.sh/uv/).
+
+## The plugins
+
+| Plugin | What it gives you | Start with | Repo |
+|---|---|---|---|
+| `caliper` | A repo's tooling for work with an AI agent: issues, a board, commits, releases and a Python gate. | `/caliper:init` | [dima-lurie/caliper](https://github.com/dima-lurie/caliper) |
+| `blueprint` | A design-record system: what a system should do, and why, kept next to the code. | `/blueprint:init` | [dima-lurie/blueprint](https://github.com/dima-lurie/blueprint) |
+
+## How it works
+
+- **It only lists.** Each plugin lives in a repo of its own, with its code, issues and releases.
+- **Releases only.** A plugin installs from its repo's `release` branch, never from `main`.
+- **Checked.** CI holds each entry against the plugin's own manifest on that branch.
+
+## More
+
+- Each plugin's README says what it does and how to start: [caliper](https://github.com/dima-lurie/caliper#readme), [Blueprint](https://github.com/dima-lurie/blueprint#readme).
+- This repo takes no issues. Report a problem or propose something in the plugin's own repo: [CONTRIBUTING.md](CONTRIBUTING.md).
+- Report a vulnerability privately: [SECURITY.md](SECURITY.md).
 
 ## License
 
